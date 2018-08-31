@@ -1,4 +1,4 @@
-This project is based upon one of my assessments from my MRes at the University of Sussex. Rather than using the typcial ANOVA for the analysis of a within-subjects design, I've opted for a multilevel model with scores nested within participants. In addition to supplementing this frequentist analysis with Bayes Factors based upon default priors. 
+This project is based upon one of my assessments from my MRes at the University of Sussex. Rather than using the typical ANOVA for the analysis of a within-subjects design, I've opted for a multilevel model with scores nested within participants. In addition to supplementing this frequentist analysis with Bayes Factors based upon default priors. 
 
 Renkwetiz and Müller's (2016) replication was based upon Nairne (2008)
 
