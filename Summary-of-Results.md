@@ -2,7 +2,7 @@
 
 # Participant Level Data
 
-All multilevel models were estimated using 'Restricted Estimation Maximum Likelihood' with participants at the level 2 unit of analysis. In turn, all Bayes Factors (BF) were calculated using the BayesFactor package [citation] and the default Cauchy priors, and treating participants as a nuisance parameter. 
+All multilevel models were estimated using 'Restricted Estimation Maximum Likelihood' with participants at the level 2 unit of analysis. In turn, all Bayes Factors (BF) were calculated using the BayesFactor package [citation] with the default Cauchy priors, and treating participants as a nuisance parameter. 
 
 ## Word Relevance
 
