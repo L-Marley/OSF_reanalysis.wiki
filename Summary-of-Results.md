@@ -4,15 +4,17 @@ The table below shows these results in terms of whether they match the findings 
 
 Table 1. Participant Level Data
 
-| Relevance | Recall | Response Time |
-| --- | --- | --- |
-| no | yes | yes |
+Paper | Relevance | Recall | Response Time |
+| --- | --- | --- | --- |
+Original | no | yes | yes |
+Replication | [] | [] | [] |
 
 Table 2. Word Level Data
 
-| Relevance | Recall |
-| --- | --- |
-| [] | [] |
+Paper | Relevance | Recall |
+| --- | --- | --- |
+Original | [] | [] |
+Replication | [] | [] |
 
 # Participant Level Data
 
