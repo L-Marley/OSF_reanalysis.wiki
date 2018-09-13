@@ -1,5 +1,19 @@
 [add intro summary/overview here]?
 
+The table below shows these results in terms of whether they match the findings of the replication and the original paper. 
+
+Table 1. Participant Level Data
+
+| Relevance | Recall | Response Time |
+| --- | --- | --- |
+| no | yes | yes |
+
+Table 2. Word Level Data
+
+| Relevance | Recall |
+| --- | --- |
+| [] | [] |
+
 # Participant Level Data
 
 All multilevel models were estimated using 'Restricted Estimation Maximum Likelihood' with participants at the level 2 unit of analysis. In turn, all Bayes Factors (BF) were calculated using the BayesFactor package [citation] with the default Cauchy priors, and treating participants as a nuisance parameter. 
