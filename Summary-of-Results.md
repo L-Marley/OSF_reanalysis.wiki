@@ -28,6 +28,19 @@ The multilevel model showed that under the survival condition words were rated a
 
 For the number of words correctly recalled participants recalled significantly more words under the survival condition, _t_(44) = 2.84, _p_ = .001. Whilst the BF also indicated support for the presence of an effect at 6.22.
 
-# Word Level Data
+## Response Time
 
 ...
+
+# Word Level Data
+
+For the following results the words used were treated as level 2 variables being given individual intercepts...
+
+## Relevance
+
+In contrast to the participant level data, the difference in ratings between scenarios was not shown to be significant when words were used as the unit of analysis, _t_(31) = 1.68, p = .102. Yet the BF for this comparison suggested that the data are insensitive, limiting the conclusions which may be drawn from this finding, BF01 = 0.82 ±1.11%. 
+
+## Recall 
+
+There was a significant recall advantage for the survival condition, _t_(31) = 3.48, p = .002
+the BF indicated strong support for the presence of an effect, BF01 = 21.50 ±4.28%
