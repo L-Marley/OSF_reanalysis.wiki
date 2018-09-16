@@ -22,15 +22,16 @@ All multilevel models were estimated using 'Restricted Estimation Maximum Likeli
 
 ## Word Relevance
 
-The multilevel model showed that under the survival condition words were rated as significantly more relevant than the vacation scenario, _t_(44) = 6.54, _p_ < .001. In line with this, the BF indicated strong support for the presence of an effect at 9.44e+06
+The multilevel model showed that under the survival condition words were rated as significantly more relevant than the vacation scenario, _t_(44) = 6.54, _p_ < .001. In line with this, the BF indicated strong support for the presence of an effect, BF01 = 9.44e+06 ±1.73%
 
 ## Recall
 
-For the number of words correctly recalled participants recalled significantly more words under the survival condition, _t_(44) = 2.84, _p_ = .001. Whilst the BF also indicated support for the presence of an effect at 6.22.
+For the number of words correctly recalled participants recalled significantly more words under the survival condition, _t_(44) = 2.84, _p_ = .001. Whilst the BF also indicated support for the presence of an effect, BF01 = 6.23 ±1.50%.
 
 ## Response Time
 
-...
+the difference was not shown to be significant, _t_(44) = 0.13, p = .898
+the BF indicated some support for the null of no effect being present, BF01 = 0.23 ±0.92%
 
 # Word Level Data
 
