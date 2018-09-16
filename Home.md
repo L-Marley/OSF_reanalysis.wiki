@@ -6,3 +6,6 @@ Current project state: Incomplete
 
 To do: 
 * Layout the instructions to run the script and any requirements within the readme.md, or within this wiki.
+* Provide a quick reference table to see which results are replicated here and any that are not.
+* Convert the results section to a more appropriate prose format.
+* Consider whether to add an implications section. 
